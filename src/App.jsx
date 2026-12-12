@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import LayoutCanvas from "./LayoutCanvas.jsx";
-import { loadPage, loadPages, loadReviewFolderContent, loadReviewFolders, loadReviewSessions, loadReviewUsers, login, logout } from "./api.js";
+import LoginPage from "./LoginPage.jsx";
+import { loadPage, loadPages, loadReviewFolderContent, loadReviewFolders, loadReviewSessions, loadReviewUsers, logout } from "./api.js";
 
 function stripFrontMatter(markdown) { return markdown.replace(/^---\s*[\s\S]*?\n---\s*/m, ""); }
 function reviewKey(id) { return `markdown-review:${id}`; }
@@ -48,7 +49,6 @@ function FilePreview({ url, name, className = "" }) {
 
 export default function App() {
   const [authenticated, setAuthenticated] = useState(Boolean(sessionStorage.getItem("reviewer_access_token")));
-  const [username, setUsername] = useState("admin"), [password, setPassword] = useState("ChangeMe123!"), [loginError, setLoginError] = useState("");
   const [pages, setPages] = useState([]), [selected, setSelected] = useState(0), [page, setPage] = useState(null);
   const [mode, setMode] = useState("compare"), [showBoxes, setShowBoxes] = useState(false), [loading, setLoading] = useState(true), [error, setError] = useState("");
   const [tab, setTab] = useState("documents");
@@ -116,7 +116,7 @@ export default function App() {
   }
   function decide(value) { if (!activeCurrent) return; localStorage.setItem(reviewKey(activeCurrent.id), JSON.stringify({ documentId: activeCurrent.id, decision: value, reviewedAt: new Date().toISOString() })); setPage({ ...page }); }
   const decision = activeCurrent ? JSON.parse(localStorage.getItem(reviewKey(activeCurrent.id)) || "null") : null;
-  if (!authenticated) return <main className="center"><form className="error" onSubmit={async e => { e.preventDefault(); try { await login(username, password); setAuthenticated(true); } catch (x) { setLoginError(x.message); } }}><h2>Sign in</h2><input value={username} onChange={e => setUsername(e.target.value)} placeholder="Username" /><input type="password" value={password} onChange={e => setPassword(e.target.value)} placeholder="Password" /><button type="submit">Login</button>{loginError && <p>{loginError}</p>}</form></main>;
+  if (!authenticated) return <LoginPage onAuthenticated={() => { setError(""); setLoading(true); setAuthenticated(true); }} />;
   if (error) return <main className="center"><div className="error"><h2>Unable to load documents</h2><p>{error}</p><p>Confirm Azure login/RBAC and the storage environment variables.</p></div></main>;
   return <div className="app">
     <header><div><h1>Azure Markdown Page Review</h1><p>{activeCurrent?.id || "Select uploaded content"}</p></div><button onClick={() => { logout(); setAuthenticated(false); }}>Logout</button><div className={`badge ${decision?.decision?.toLowerCase()}`}>{decision?.decision || "NOT REVIEWED"}</div></header>

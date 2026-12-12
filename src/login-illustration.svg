@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 490" fill="none">
+<defs><linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a744ef"/><stop offset="1" stop-color="#7134d0"/></linearGradient><linearGradient id="screen" x2="0" y2="1"><stop stop-color="#e8d7ff"/><stop offset="1" stop-color="#b59ae8"/></linearGradient></defs>
+<ellipse cx="315" cy="448" rx="281" ry="15" fill="#f3effa"/>
+<!-- desk -->
+<path d="M215 283L174 440M513 283L557 440M461 283L432 440M272 283L295 440" stroke="#8060b4" stroke-width="9" stroke-linecap="round"/>
+<rect x="177" y="274" width="391" height="12" rx="6" fill="#9473cd"/>
+<!-- monitor -->
+<rect x="256" y="103" width="211" height="143" rx="9" fill="#9571cc"/><rect x="249" y="100" width="210" height="143" rx="9" fill="url(#screen)"/><rect x="259" y="110" width="190" height="120" rx="4" fill="#f7f4fc"/>
+<rect x="280" y="123" width="68" height="91" rx="4" fill="#fff"/><rect x="359" y="123" width="70" height="91" rx="4" fill="#fff"/>
+<rect x="289" y="135" width="45" height="6" rx="3" fill="#9b75d8"/><path d="M289 152h49m-49 10h40m-40 10h46m-46 29h41" stroke="#d2c3e7" stroke-width="4" stroke-linecap="round"/><rect x="289" y="180" width="49" height="11" rx="2" fill="#d8c5f4"/>
+<text x="369" y="148" fill="#8e4bd9" font-family="monospace" font-size="16" font-weight="bold">#</text><path d="M369 160h48m-48 11h39m-39 11h43m-43 12h31" stroke="#d4c4e8" stroke-width="4" stroke-linecap="round"/>
+<path d="M344 243v23h-24v8h76v-8h-25v-23" fill="#c1a6e9"/><rect x="293" y="267" width="82" height="5" rx="2.5" fill="#b9a2d8"/>
+<!-- floating status -->
+<circle cx="291" cy="78" r="17" fill="#f9b5ce"/><path d="M281 73h20v12h-20z M281 73l10 7 10-7" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="347" cy="48" r="15" fill="#80cf8f"/><path d="m340 48 5 5 9-10" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="401" cy="77" r="16" fill="#9b6de2"/><path d="M394 77h14m-7-7v14" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+<!-- books and cup -->
+<rect x="484" y="192" width="16" height="82" rx="2" fill="#f6c84d"/><rect x="502" y="184" width="17" height="90" rx="2" fill="#76c9a5"/><rect x="521" y="198" width="18" height="76" rx="2" fill="#6d94df"/><path d="M492 205v49m18-57v55m20-42v46" stroke="white" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M457 252h20v15a7 7 0 0 1-7 7h-6a7 7 0 0 1-7-7z" fill="#e66a9e"/><path d="M457 255h-5a5 5 0 0 0 0 10h5" stroke="#e66a9e" stroke-width="4"/>
+<!-- reviewer -->
+<path d="M126 121c-23 3-37 23-35 46 1 22-16 41-25 57-13 24-8 51 19 59l77-23c15-18 12-41 2-57-9-14-8-28-5-48z" fill="#34254e"/>
+<path d="M154 145c18 3 27 17 24 32-2 13-10 24-22 26l-5 23-29-8 12-38z" fill="#efb49f"/><path d="M115 163c-3-23 12-44 34-44 17 0 24 10 34 16-5 13-19 19-34 19l-5 24-16 4z" fill="#34254e"/>
+<path d="M126 205c25-5 44 11 54 35l18 44-22 50-80-16 2-67c1-22 11-41 28-46z" fill="url(#shirt)"/>
+<path d="M164 223q12-4 22 14l23 28 55-1 2 13-69 7q-9-1-15-10l-27-30" fill="#a348e8"/><path d="M260 263q17-5 27 4l5 7-29 3z" fill="#efb49f"/>
+<path d="M100 307c29 0 64-4 91 0 33 5 49 14 45 41l-16 66-27-2 4-63-59-4c-31 1-44-14-38-38z" fill="#704184"/><path d="M193 351l-11 66h-27l-9-74" fill="#704184"/><path d="M155 413h26l4 15 14 5q6 11-5 11h-34q-12 0-11-10zM193 410l26 2 5 12 17 7q6 12-6 12h-37q-10 0-8-10z" fill="#332744"/>
+<!-- chair -->
+<path d="M66 258h67l11 75q2 20 23 20h38v14h-62q-31 0-37-29z" fill="#bc9aeb"/><path d="M65 258h65l-2 90H91q-26 0-26-27z" fill="#a383d4"/><path d="M91 362l-29 80m103-79 29 79m-60-78-2 78" stroke="#9b7ac9" stroke-width="7" stroke-linecap="round"/>
+<!-- plant -->
+<path d="M550 394q-14-44-38-58-22-13-29 1-12 27 62 59" fill="#e983bb"/><path d="M553 393q-22-36-8-62 9-16 18 2 11 23-10 60" fill="#a38bdb"/><path d="M554 397q15-48 45-48 14 0 4 17-14 20-49 31" fill="#7546c1"/><path d="M530 390h45l-8 52h-29z" fill="#76448e"/>
+<!-- bag -->
+<rect x="343" y="384" width="77" height="58" rx="4" fill="#7798e7"/><path d="M367 384v-5a14 14 0 0 1 28 0v5" stroke="#493a76" stroke-width="4"/><path d="M343 406h77v-22h-77z" fill="#a4baf0"/><rect x="375" y="401" width="14" height="9" rx="3" fill="#fff"/>
+</svg>
